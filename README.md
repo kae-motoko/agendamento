@@ -150,6 +150,21 @@ curl -X PATCH http://localhost:8080/api/v1/agendamentos/7b8e5c1d-61ef-4a92-91f8-
   "timestamp": "2026-05-20T01:20:00.987654"
 }
 ```
+
+## 🗂️ Coleção de Requisições (Bruno)
+
+Para facilitar os testes e a exploração dos endpoints de forma visual, este repositório inclui uma **Collection** pré-configurada para o [Bruno](https://www.usebruno.com/) — um cliente de API open-source, na pasta `collection`.
+
+### Como importar e utilizar:
+
+1. **Instale o Bruno:** Caso ainda não o possua, realize o download gratuito no [site oficial](https://www.usebruno.com/downloads).
+2. **Abra a Collection:**
+    * Inicie o aplicativo Bruno.
+    * Clique em **Open Collection** na tela inicial.
+    * Navegue até a raiz deste repositório e selecione a pasta da collection (ex: `bruno-collection` ou o nome que você definiu para o diretório).
+3. **Realize os Testes:** Todos os cenários (criação, busca, listagem com paginação e atualização de status) já estão mapeados com os *payloads* de exemplo. Com a aplicação rodando localmente, basta disparar as requisições.
+
+
 📡 Integração e Eventos (Mensageria)
 ------------------------------------
 
